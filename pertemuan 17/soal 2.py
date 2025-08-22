@@ -7,3 +7,4 @@ koordinat_baru = (koordinat_awal[0], 25)
 
 print("Koordinat awal:", koordinat_awal)
 print("Koordinat baru:", koordinat_baru )
+print(type(koordinat_baru ))
